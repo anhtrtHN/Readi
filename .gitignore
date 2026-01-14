@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Env
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/
+!.streamlit/config.toml
+
+# VS Code
+.vscode/
+
+# Environment Variables (Secrets)
+.env
+
+# Fonts (if downloaded dynamically, but user might want them committed if they are small)
+# fonts/ 
+# Keeping fonts for now as they are dependencies.
+
+# PDF outputs
+*.pdf
+*.txt
